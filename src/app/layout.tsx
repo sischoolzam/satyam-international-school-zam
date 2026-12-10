@@ -8,6 +8,7 @@ import { CookieConsentBanner } from "@/components/cookie-consent-banner";
 import { FirebaseAnalytics } from "@/components/analytics/firebase-analytics";
 import { GoogleTagManager } from "@/components/analytics/google-tag-manager";
 import { ToastProvider } from "@/components/shared/ui/Toast/ToastProvider";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -69,6 +70,7 @@ export default function RootLayout({
           <CookieConsentBanner />
           <FirebaseAnalytics />
           <GoogleTagManager />
+          <SpeedInsights />
         </ToastProvider>
       </body>
     </html>
